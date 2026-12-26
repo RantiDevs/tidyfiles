@@ -18,7 +18,7 @@ python tidyfiles.py undo ~/Downloads            # put everything back
 python tidyfiles.py duplicates ~/Downloads      # list identical files
 ```
 
-Needs Python 3.9 or newer.
+Needs Python 3.10 or newer.
 
 ## Tests
 
